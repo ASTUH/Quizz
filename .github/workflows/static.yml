@@ -1,0 +1,15 @@
+// Pseudocode structure
+const questions = {
+  apple: [
+    { q: "Taste?", options: ["sweet", "spicy", "salty"], answer: "sweet" },
+    { q: "Shape?", options: ["round", "triangle", "square"], answer: "round" },
+  ],
+  orange: [
+    { q: "Taste?", options: ["sweet", "spicy", "salty"], answer: "sweet" },
+    { q: "Shape?", options: ["round", "triangle", "square"], answer: "round" },
+  ],
+  onion: [
+    { q: "Taste?", options: ["sweet", "spicy", "salty"], answer: "spicy" },
+    { q: "Shape?", options: ["round", "triangle", "square"], answer: "round" },
+  ],
+}
